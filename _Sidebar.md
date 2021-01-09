@@ -1,0 +1,1 @@
+[Pipe](https://github.com/Navesvjv/comandos_shell/wiki/Comandos-Shell#pipe-)
