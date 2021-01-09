@@ -1,4 +1,16 @@
+[ls](#ls)
+[ps](#ps)
+[pipe](#pipe)
+[more](#more)
 [grep](#grep)
+[mkdir](#mkdir)
+[touch](#touch)
+[](#)
+[](#)
+[](#)
+[](#)
+[](#)
+[](#)
 
 # COMANDOS SHELL
 ## ls
