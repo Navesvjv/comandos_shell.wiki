@@ -1,10 +1,10 @@
-[ls](#ls)
-[ps](#ps)
-[pipe](#pipe)
-[more](#more)
-[grep](#grep)
-[mkdir](#mkdir)
-[touch](#touch)
+[ls](#ls)<br>
+[ps](#ps)<br>
+[pipe](#pipe)<br>
+[more](#more)<br>
+[grep](#grep)<br>
+[mkdir](#mkdir)<br>
+[touch](#touch)<br>
 [](#)
 [](#)
 [](#)
